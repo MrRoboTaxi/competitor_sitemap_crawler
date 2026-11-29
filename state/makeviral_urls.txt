@@ -151,6 +151,7 @@ https://www.makeviral.ai/templates/birds-of-a-feather-ai-trend
 https://www.makeviral.ai/templates/birthday-car-ai-trend
 https://www.makeviral.ai/templates/black-and-white-cinematic-ai-video
 https://www.makeviral.ai/templates/black-and-white-wet-look-ai-photo
+https://www.makeviral.ai/templates/blok3-ai-trend
 https://www.makeviral.ai/templates/blue-screen-glitch-ai-trend
 https://www.makeviral.ai/templates/bonito-bonito-ai-baby-dance
 https://www.makeviral.ai/templates/boom-clap-confetti-ai-trend
@@ -301,6 +302,7 @@ https://www.makeviral.ai/templates/fitting-room-outfit-change-ai-trend
 https://www.makeviral.ai/templates/flamingo-float-ai-trend
 https://www.makeviral.ai/templates/flash-couple-silhouette-ai-photo
 https://www.makeviral.ai/templates/flower-bouquet-of-me-ai-trend
+https://www.makeviral.ai/templates/flower-in-a-hurricane-dance-ai-trend
 https://www.makeviral.ai/templates/flower-nose-ai-trend
 https://www.makeviral.ai/templates/flying-roadster-ai-trend
 https://www.makeviral.ai/templates/fridge-pov-ai-trend
@@ -420,6 +422,7 @@ https://www.makeviral.ai/templates/its-time-christmas-ai-trend
 https://www.makeviral.ai/templates/ive-looks-can-kill-ai-dance
 https://www.makeviral.ai/templates/james-bond-reveal-ai-trend
 https://www.makeviral.ai/templates/jatayu-ai-video
+https://www.makeviral.ai/templates/jcpenney-photoshoot-ai-trend
 https://www.makeviral.ai/templates/jensen-huang-ai-video
 https://www.makeviral.ai/templates/jim-friday-night-dinner-ai-trend
 https://www.makeviral.ai/templates/jingle-bell-brazil-dance-ai
@@ -456,6 +459,7 @@ https://www.makeviral.ai/templates/le-dije-a-chatgpt-ai-trend
 https://www.makeviral.ai/templates/lego-car-wash-ai-trend
 https://www.makeviral.ai/templates/leo-cheers-ai-trend
 https://www.makeviral.ai/templates/lets-break-up-ai-trend
+https://www.makeviral.ai/templates/lighter-transition-ai-trend
 https://www.makeviral.ai/templates/like-jennie-ai-trend
 https://www.makeviral.ai/templates/lil-t-jones-ai-dance
 https://www.makeviral.ai/templates/lil-yachty-walkout-ai-trend
@@ -569,6 +573,7 @@ https://www.makeviral.ai/templates/puerto-rican-mami-ai-dance
 https://www.makeviral.ai/templates/pull-out-of-tv-ai-trend
 https://www.makeviral.ai/templates/pumpkin-kick-ai-trend
 https://www.makeviral.ai/templates/putin-trump-karaoke-ai-trend
+https://www.makeviral.ai/templates/q50-sweater-weather-ai-trend
 https://www.makeviral.ai/templates/quiet-on-the-creek-ai-trend
 https://www.makeviral.ai/templates/raindance-ai-trend
 https://www.makeviral.ai/templates/ramalama-ai-trend
@@ -683,12 +688,14 @@ https://www.makeviral.ai/templates/tim-burton-girls-ai-trend
 https://www.makeviral.ai/templates/times-square-billboard-ai-trend
 https://www.makeviral.ai/templates/tiny-desk-ai-trend
 https://www.makeviral.ai/templates/tiny-me-in-a-box-ai-trend
+https://www.makeviral.ai/templates/to-me-my-x-men-ai-trend
 https://www.makeviral.ai/templates/toc-toc-dance-ai-trend
 https://www.makeviral.ai/templates/toesa-quit-job-ai-trend
 https://www.makeviral.ai/templates/tom-hardy-legend-edit-ai
 https://www.makeviral.ai/templates/toosie-slide-ai-trend
 https://www.makeviral.ai/templates/topo-gigio-celebration-ai-trend
 https://www.makeviral.ai/templates/tory-lanez-freestyle-ai-trend
+https://www.makeviral.ai/templates/touch-my-body-ai-dance
 https://www.makeviral.ai/templates/toy-car-to-real-car-ai-trend
 https://www.makeviral.ai/templates/toz-pembe-ai-trend
 https://www.makeviral.ai/templates/training-season-dance-ai-trend
@@ -718,8 +725,10 @@ https://www.makeviral.ai/templates/virtual-insanity-ai-trend
 https://www.makeviral.ai/templates/vlogmas-intro-ai-cartoon
 https://www.makeviral.ai/templates/vossi-bop-ai-trend
 https://www.makeviral.ai/templates/waist-heart-ai-trend
+https://www.makeviral.ai/templates/waiter-dance-ai-trend
 https://www.makeviral.ai/templates/waiting-on-my-fries-ai-trend
 https://www.makeviral.ai/templates/walk-it-like-i-talk-it-ai-trend
+https://www.makeviral.ai/templates/washing-machine-transition-ai-trend
 https://www.makeviral.ai/templates/wassup-in-a-minute-ai-trend
 https://www.makeviral.ai/templates/water-flyboard-ai-trend
 https://www.makeviral.ai/templates/we-dont-talk-anymore-dance-ai-trend
@@ -751,5 +760,6 @@ https://www.makeviral.ai/templates/you-rock-my-world-ai-trend
 https://www.makeviral.ai/templates/you-talking-bout-me-ai-trend
 https://www.makeviral.ai/templates/you-tweaking-ai-trend
 https://www.makeviral.ai/templates/your-next-opponent-is-you-ai-trend
+https://www.makeviral.ai/templates/youre-gonna-work-ai-trend
 https://www.makeviral.ai/templates/zodiac-birthday-ai-trend
 https://www.makeviral.ai/templates/zoolander-who-is-she-ai-trend
