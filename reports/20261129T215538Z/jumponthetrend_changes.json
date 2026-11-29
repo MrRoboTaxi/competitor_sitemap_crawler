@@ -1,0 +1,21 @@
+{
+  "generated_at": "20261129T215538Z",
+  "counts": {
+    "active": 642,
+    "coming_soon": 1,
+    "rising": 5,
+    "sitemap": 644,
+    "total": 649
+  },
+  "events": [
+    {
+      "url": "https://jumponthetrend.app/trends/video-from-santa-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/video-from-santa.webp?v=1792746052",
+      "name": "Video From Santa",
+      "description": "Santa at his North Pole desk says your child's name and your own message, in his own voice.",
+      "previous_status": "",
+      "event": "new"
+    }
+  ]
+}
