@@ -1,0 +1,21 @@
+{
+  "generated_at": "20261205T215950Z",
+  "counts": {
+    "active": 700,
+    "coming_soon": 1,
+    "rising": 5,
+    "sitemap": 702,
+    "total": 707
+  },
+  "events": [
+    {
+      "url": "https://jumponthetrend.app/trends/grinch-dance-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/grinch-dance.webp?v=1796480753",
+      "name": "Grinch Dance (Ain't Never Ran)",
+      "description": "You in the Grinch Dance trend: in red-and-white striped Christmas pyjamas by a lit Christmas tree, doing the fast, bouncy \"I ain't never ran from the Grinch\" routine full length to the camera, with kicks, wide-legged bounces and both arms punched up at the end.",
+      "previous_status": "",
+      "event": "new"
+    }
+  ]
+}
