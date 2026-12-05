@@ -1,0 +1,75 @@
+{
+  "generated_at": "20261205T110935Z",
+  "counts": {
+    "active": 699,
+    "coming_soon": 1,
+    "rising": 5,
+    "sitemap": 701,
+    "total": 706
+  },
+  "events": [
+    {
+      "url": "https://jumponthetrend.app/trends/aw-yea-philly-drill-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/aw-yea-philly-drill.webp?v=1796461702",
+      "name": "Aw Yea Philly Drill",
+      "description": "You in the Aw Yea Philly Drill trend: in camo trousers, an olive tee and a tan vest, you high-step up the room to the phone, grin right into the lens, then drill the dance with kicks, arm flaps and a spin.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/damon-church-entrance-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/damon-church-entrance.webp?v=1796460044",
+      "name": "Damon Church Entrance",
+      "description": "You walk into the church in a black suit while every head in the pews turns round: a flick of water from the bowl by the door, a hand to the brow and chest, and a cool stare down the room in close-up.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/dj-cooking-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/dj-cooking.webp?v=1796463166",
+      "name": "DJ Cooking",
+      "description": "You in a loose leopard-print shirt, cooking at a glowing DJ controller in your kitchen: you dance between the deck and the wok, pour in the oil and tip in the food, and on the drop the wok goes up in a fireball while you turn to the lens shouting, then grinning.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/gangstas-paradise-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/gangstas-paradise.webp?v=1796460044",
+      "name": "Gangsta's Paradise",
+      "description": "You and a friend as the rap duo in the Gangsta's Paradise AI parody: one of you raps the verse on a suburban street in front of a choir in yellow protective suits, the other takes the mic for the chorus in a big close-up at the end.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/keep-it-gangsta-dance-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/keep-it-gangsta-dance.webp?v=1796461702",
+      "name": "Keep It Gangsta Dance",
+      "description": "You as the dancer in the Keep It Gangsta dance: a slow, heavy strut in a big grey work shirt and baggy grey trousers in front of a stone-and-brick wall, a bandana swing and a walk out of frame, to Nhale's song.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/monkey-vs-lions-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/monkey-vs-lions.webp?v=1796461702",
+      "name": "Monkey vs Lions",
+      "description": "Your pet (or you) is the cool rider: sprawled over an old black motorbike, smoking on it as a pride of lions gathers, staring into the lens with a cigarette at the mouth, then riding down a dirt track between two lines of lions with both arms up.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/walking-effect-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/walking-effect.webp?v=1796460044",
+      "name": "AI Walking Effect",
+      "description": "You walk calmly straight toward the camera along a sunlit glass-fronted walkway, a grey jacket hooked over your shoulder, in a black shirt and grey trousers: the AI walking effect, with your face.",
+      "previous_status": "",
+      "event": "new"
+    }
+  ]
+}
