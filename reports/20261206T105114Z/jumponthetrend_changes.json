@@ -1,0 +1,48 @@
+{
+  "generated_at": "20261206T105114Z",
+  "counts": {
+    "active": 703,
+    "coming_soon": 1,
+    "rising": 5,
+    "sitemap": 705,
+    "total": 710
+  },
+  "events": [
+    {
+      "url": "https://jumponthetrend.app/trends/cat-homies-link-up-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/cat-homies-link-up.webp?v=1796547218",
+      "name": "Cat Homies Link Up",
+      "description": "Your pet is the lead cat of the homies: up on its hind legs with a gang of tabby cats by a cupboard full of cat food, it dances in a paws-out huddle, waves its paws up at the shelves, then steps right up to the lens and stares straight in, wide-eyed.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/firefighter-ai-photo-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/firefighter-ai-photo.webp?v=1796548506",
+      "name": "Firefighter AI Photo",
+      "description": "You in full black firefighter turnout gear with yellow-and-silver reflective bands: a mirror selfie with the helmet on, a full-length shot with the helmet under your arm, and a pose in a corner-shop aisle lit by the drinks fridges.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/sob-x-rbe-freestyle-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/sob-x-rbe-freestyle.webp?v=1796548507",
+      "name": "SOB x RBE Freestyle",
+      "description": "Three friends sit shoulder to shoulder at a radio-studio table in front of a logo wall: the one in the middle raps a smooth verse into the mic, the one on the left laughs and throws a fist up, the one on the right in the green hoodie nods along.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/titanic-rose-arrival-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/titanic-rose-arrival.webp?v=1796548507",
+      "name": "Titanic Rose Arrival",
+      "description": "You step down out of the vintage car at the dock under a huge purple hat: seen from above, the gloved hand and the hat sweep past, then the brim lifts and your face looks up at the ship.",
+      "previous_status": "",
+      "event": "new"
+    }
+  ]
+}
