@@ -1,0 +1,39 @@
+{
+  "generated_at": "20261207T120419Z",
+  "counts": {
+    "active": 703,
+    "coming_soon": 1,
+    "rising": 5,
+    "sitemap": 705,
+    "total": 710
+  },
+  "events": [
+    {
+      "url": "https://jumponthetrend.app/trends/pay-full-price-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/pay-full-price.webp?v=1796636227",
+      "name": "He Wanna Pay Full Price",
+      "description": "Behind the counter of a phone shop full of balloons, you and a friend are the two salesmen in navy polos who break into the full-price chant and dance when a customer says they'll pay full price, ending with a kiss on the customer's cheek.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/please-dont-return-us-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/please-dont-return-us.webp?v=1796634012",
+      "name": "Please Don't Return Us",
+      "description": "A box flies off a truck under a motorway overpass, tumbles across the walkway and lands; a hand opens it, and inside your pet stands on its hind legs in a little Santa hat and dances with two lambs.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/this-generation-rules-the-nation-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/this-generation-rules-the-nation.webp?v=1796634012",
+      "name": "This Generation Rules the Nation",
+      "description": "You start the This Generation Rules the Nation dance alone in a warm living room, then two friends jump out from behind you, one each side, and the three of you do the routine to Pass the Dutchie in one full-length take.",
+      "previous_status": "",
+      "event": "new"
+    }
+  ]
+}
