@@ -1,0 +1,30 @@
+{
+  "generated_at": "20261209T005715Z",
+  "counts": {
+    "active": 704,
+    "coming_soon": 1,
+    "rising": 5,
+    "sitemap": 705,
+    "total": 710
+  },
+  "events": [
+    {
+      "url": "https://jumponthetrend.app/trends/girl-and-a-zombie-dance-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/girl-and-a-zombie-dance.webp?v=1796740511",
+      "name": "A Girl and a Zombie Dance",
+      "description": "You dance in front by a white fence at night while your friend, hidden right behind you, waves a second pair of arms as the zombie; then you swap, dance side by side, take turns at the front and dash out of frame, in one 27-second take.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/just-a-memory-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/just-a-memory.webp?v=1796740511",
+      "name": "Just a Memory",
+      "description": "You dance on a wooden table in a warm-lit room, hands behind your head, then break apart from the head down into dark smoke and blue and orange sparks; the table stands empty, a white flash fills the frame and it fades to black, under the line \"One day, i will be just a memory\".",
+      "previous_status": "",
+      "event": "new"
+    }
+  ]
+}
