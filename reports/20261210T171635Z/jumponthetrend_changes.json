@@ -1,0 +1,48 @@
+{
+  "generated_at": "20261210T171635Z",
+  "counts": {
+    "active": 703,
+    "coming_soon": 1,
+    "rising": 5,
+    "sitemap": 704,
+    "total": 709
+  },
+  "events": [
+    {
+      "url": "https://jumponthetrend.app/trends/dont-drop-that-thun-thun-dance-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/dont-drop-that-thun-thun-dance.webp?v=1796897255",
+      "name": "Don't Drop That Thun Thun Dance",
+      "description": "A phone lies on the floor looking up; you and your friends stand in a row above it, then each of you steps over the lens to kick and drop low, and the one in the white-and-red jersey ends it falling onto the floor in front of the camera, in one 15-second take.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/jingle-bells-singing-cat-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/jingle-bells-singing-cat.webp?v=1796898193",
+      "name": "Jingle Bells Singing Cat",
+      "description": "Your cat or dog sits up in front of the Christmas tree and the fireplace and sings a Christmas song to the camera, eyes shut at first, then eyes wide open, one front paw swinging along.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/steal-santa-gift-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/steal-santa-gift.webp?v=1796897002",
+      "name": "Steal Santa's Gifts",
+      "description": "On a snowy street of houses in Christmas lights, you sneak up while Santa is bent over, grab his big red sack of presents and run right past the camera; Santa packs a snowball and throws it, and it bursts on your head as you jog off grinning with the sack over your shoulder.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/world-hold-on-dance-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/world-hold-on-dance.webp?v=1796897255",
+      "name": "World Hold On Dance",
+      "description": "You lean into the phone singing, step back and dance the World Hold On routine in a row with two friends on a night street in front of a lit stone building, then all three walk up to the camera, in one 15-second take.",
+      "previous_status": "",
+      "event": "new"
+    }
+  ]
+}
