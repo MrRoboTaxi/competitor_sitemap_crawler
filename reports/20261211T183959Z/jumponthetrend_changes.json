@@ -1,0 +1,39 @@
+{
+  "generated_at": "20261211T183959Z",
+  "counts": {
+    "active": 701,
+    "coming_soon": 1,
+    "rising": 5,
+    "sitemap": 702,
+    "total": 707
+  },
+  "events": [
+    {
+      "url": "https://jumponthetrend.app/trends/chicken-banana-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/chicken-banana.webp?v=1796979604",
+      "name": "Chicken Banana",
+      "description": "Your pet stands up on its hind legs in a banana suit beside a pet in a fluffy chicken suit and dances to the Chicken Banana song in a bright living room, throwing its front paws up over its head, in one 15-second take.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/my-milkshake-dance-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/my-milkshake-dance.webp?v=1796979604",
+      "name": "My Milkshake Dance",
+      "description": "You lead the Milkshake dance in matching denim with two friends on a sunny city plaza under a big cloudy sky: the crouch, the arm sweeps, the hair whip, the punch toward the camera and the spin, then all three walk up to the camera grinning, in one 19-second take.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/snow-trampoline-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/snow-trampoline.webp?v=1796979604",
+      "name": "Snow Trampoline",
+      "description": "In a snowy back garden, you sprint at a low black springboard, launch high into the air with both arms flung wide and a huge smile, glide across the yard and smack straight into a big tree trunk, then slide down into the snow.",
+      "previous_status": "",
+      "event": "new"
+    }
+  ]
+}
