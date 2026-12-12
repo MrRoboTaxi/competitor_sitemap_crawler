@@ -1,0 +1,39 @@
+{
+  "generated_at": "20261212T171856Z",
+  "counts": {
+    "active": 700,
+    "coming_soon": 1,
+    "rising": 5,
+    "sitemap": 701,
+    "total": 706
+  },
+  "events": [
+    {
+      "url": "https://jumponthetrend.app/trends/keep-the-change-pizza-delivery-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/keep-the-change-pizza-delivery.webp?v=1797065713",
+      "name": "Keep the Change Pizza Delivery",
+      "description": "You're the pizza driver at a Christmas-lit porch at night: the customer hands you a $100 bill, says keep the change, and you sob until a second $100 comes your way, in one 30-second take with the skit's own voice.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/mi-version-barrio-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/mi-version-barrio.webp?v=1797065713",
+      "name": "Mi Versión Barrio",
+      "description": "You stand on a quiet paved lot in a white shirt when your barrio version, also you, walks in wearing an oversized black tee, a thick silver chain and tattoos, shakes your hand, and the two of you turn to the camera, in one 10-second take.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/werewolf-selfie-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/werewolf-selfie.webp?v=1797065713",
+      "name": "Werewolf Selfie",
+      "description": "You walk toward the camera down a snowy road at night under a full moon, a huge black werewolf leaps out of the trees and rears up behind you with its claws raised, and you calmly take a flash selfie with it, then walk on past the camera.",
+      "previous_status": "",
+      "event": "new"
+    }
+  ]
+}
