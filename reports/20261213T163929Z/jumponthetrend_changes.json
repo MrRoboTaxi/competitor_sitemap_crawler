@@ -1,0 +1,39 @@
+{
+  "generated_at": "20261213T163929Z",
+  "counts": {
+    "active": 702,
+    "coming_soon": 1,
+    "rising": 5,
+    "sitemap": 703,
+    "total": 708
+  },
+  "events": [
+    {
+      "url": "https://jumponthetrend.app/trends/leaving-my-old-self-in-2026-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/leaving-my-old-self-in-2026.webp?v=1797159320",
+      "name": "Leaving My Old Self in 2026",
+      "description": "On a misty mountain bridge you walk forward in a long black coat while your old self in a cream sweater smiles and waves goodbye; you pour fuel, drop a lit lighter, the bridge goes up in flames, and you walk on past the camera: no way back, only forward.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/patrick-dance-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/patrick-dance.webp?v=1797160000",
+      "name": "Patrick Dance",
+      "description": "Two friends in black tops and royal-blue joggers do the Patrick dance in a white hallway: one up close to the phone in a black zip-up jacket, the other behind in the doorway in a black T-shirt, each whipping one arm across to the opposite shoulder with the hips going the other way, in one 8-second take.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/teri-shoshon-mein-car-transition-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/teri-shoshon-mein-car-transition.webp?v=1797159320",
+      "name": "Teri Shoshon Mein Car Transition",
+      "description": "You buckle up in daylight, turn the steering wheel so it sweeps across the camera, and a hand clears the lens to show you at night, dressed up in red car light.",
+      "previous_status": "",
+      "event": "new"
+    }
+  ]
+}
