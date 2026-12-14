@@ -1,0 +1,39 @@
+{
+  "generated_at": "20261214T175930Z",
+  "counts": {
+    "active": 705,
+    "coming_soon": 1,
+    "rising": 5,
+    "sitemap": 706,
+    "total": 711
+  },
+  "events": [
+    {
+      "url": "https://jumponthetrend.app/trends/black-and-white-christmas-lights-portrait-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/black-and-white-christmas-lights-portrait.webp?v=1797238510",
+      "name": "Black and White Christmas Lights Portrait",
+      "description": "A black-and-white close portrait: you in a dark chunky turtleneck hold a tangle of glowing Christmas lights under your chin, look down at the bulbs, then lift your eyes to the camera and smile as it slowly moves in; only the lights are in colour.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/i-want-a-hamburger-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/i-want-a-hamburger.webp?v=1797238510",
+      "name": "I Want a Hamburger",
+      "description": "Your pet sits on the floor of a fast-food restaurant and begs the camera for a hamburger, then the same pet is the cashier behind the counter in a red cap giving a long stare, then it's back on the floor asking for a soda too, in three shots over 10 seconds.",
+      "previous_status": "",
+      "event": "new"
+    },
+    {
+      "url": "https://jumponthetrend.app/trends/what-does-the-fox-say-hair-flip-ai-trend/",
+      "status": "active",
+      "image": "https://jumponthetrend.app/cards/what-does-the-fox-say-hair-flip.webp?v=1797239650",
+      "name": "What Does the Fox Say Hair Flip",
+      "description": "In a dim bedroom, a person in a lilac sweatshirt films a selfie, smiling at the phone with their hair down, until a gust from off camera blasts the hair up and back off the forehead; they laugh at the lens with the forehead bare, then a jump cut to a close-up of them laugh-crying behind one hand.",
+      "previous_status": "",
+      "event": "new"
+    }
+  ]
+}
