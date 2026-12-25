@@ -1,0 +1,11 @@
+{
+  "site": "Supermaker",
+  "count": 5,
+  "urls": [
+    "https://supermaker.ai/ar/mcp/claude",
+    "https://supermaker.ai/hu/mcp/claude",
+    "https://supermaker.ai/mcp/claude",
+    "https://supermaker.ai/vi/mcp/claude",
+    "https://supermaker.ai/video/ai-popcorn-rain-effect"
+  ]
+}
