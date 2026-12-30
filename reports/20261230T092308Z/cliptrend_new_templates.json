@@ -1,0 +1,20 @@
+{
+  "generated_at": "20261230T092308Z",
+  "count": 2,
+  "templates": [
+    {
+      "url": "https://cliptrend.ai/ai-video-effects/anime-fight-ai",
+      "image": "/effects/anime-fight-ai/example-poster.webp",
+      "name": "Anime Fight AI",
+      "description": "Cast two friends in an anime rooftop duel.",
+      "credits": "48 credits"
+    },
+    {
+      "url": "https://cliptrend.ai/ai-video-effects/isekai-ai",
+      "image": "/effects/isekai-ai/example-poster.webp",
+      "name": "Isekai AI",
+      "description": "Step through a portal into an anime world.",
+      "credits": "48 credits"
+    }
+  ]
+}
